@@ -1,10 +1,669 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Chala Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Chala Girma's portfolio — aspiring web developer, Information Science student, network marketer, and digital entrepreneur.">
+
+  <title>Chala Girma | Personal Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="script.js" defer></script>
 </head>
+
 <body>
-    <h1>Welcome to My Portfolio</h1>
-    <p>My name is Chala Girma.</p>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+      <a class="logo" href="#home">CG<span>.</span></a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a class="nav-contact" href="#contact">Contact Me ↗</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Home Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <p class="eyebrow">
+            <span class="status-dot"></span>
+            WELCOME TO MY PORTFOLIO
+          </p>
+
+          <p class="intro">Hello, my name is</p>
+
+          <h1>Chala <span>Girma.</span></h1>
+
+          <h2 class="hero-role">
+            Aspiring Web Developer | Information Science Student |
+            Network Marketer | Digital Entrepreneur
+          </h2>
+
+          <p class="hero-description">
+            I am an Information Science student at Jimma University,
+            an aspiring web developer, a network marketer, and a
+            digital entrepreneur. I am interested in technology,
+            creativity, personal development, and building meaningful
+            connections and useful solutions for people.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work <span>↗</span>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-motto">
+            <span class="motto-line"></span>
+            <p>Learn. Build. Improve. Repeat.</p>
+          </div>
+
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="hero-visual">
+
+          <div class="visual-glow"></div>
+
+          <div class="portrait-frame">
+
+            <!-- Keep your photo in the same folder as index.html. -->
+
+            <img
+              class="portrait"
+              src="photo_2026-09-30_10-54-31.jpg"
+              alt="Portrait of Chala Girma"
+              onerror="this.hidden=true;document.querySelector('.photo-placeholder').hidden=false"
+            >
+
+            <div class="photo-placeholder" hidden>
+              <div class="placeholder-initials">CG</div>
+              <p>Place your photo here</p>
+              <span>photo_2026-09-30_10-54-31.jpg</span>
+            </div>
+
+          </div>
+
+          <div class="floating-card card-top">
+            <span class="floating-icon">⌘</span>
+            <div>
+              <strong>Creative Mind</strong>
+              <small>Always learning</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-bottom">
+            <span class="floating-icon">✦</span>
+            <div>
+              <strong>Future Focused</strong>
+              <small>Building tomorrow</small>
+            </div>
+          </div>
+
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+        </div>
+      </div>
+
+      <div class="container hero-footer">
+        <span>INFORMATION SCIENCE</span>
+        <span class="footer-divider">•</span>
+        <span>WEB DEVELOPMENT</span>
+        <span class="footer-divider">•</span>
+        <span>NETWORK MARKETING</span>
+        <span class="footer-divider">•</span>
+        <span>DIGITAL ENTREPRENEURSHIP</span>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>A little about <span>my journey.</span></h2>
+          <p>
+            Curiosity drives me. Learning helps me grow.
+            Technology gives me the tools to create.
+          </p>
+        </div>
+
+        <div class="about-grid">
+
+          <!-- About Me -->
+          <article class="about-card">
+
+            <div class="section-icon">01</div>
+
+            <h3>About Me</h3>
+
+            <p>
+              My name is Chala Girma, and I am a third-year
+              Information Science student at Jimma University,
+              Ethiopia. I am also involved in network marketing
+              and have an interest in digital entrepreneurship.
+            </p>
+
+            <p>
+              I am interested in web development, technology,
+              entrepreneurship, creative design, communication,
+              and problem-solving. I believe technology and
+              business can connect people, improve businesses,
+              and create opportunities for individuals and communities.
+            </p>
+
+            <p>
+              I am continuing to learn, improve my abilities,
+              and turn my ideas into useful projects. I want
+              to develop both my technical knowledge and my
+              business experience to create meaningful opportunities.
+            </p>
+
+          </article>
+
+          <!-- Education -->
+          <article class="about-card education-card">
+
+            <div class="section-icon">02</div>
+
+            <h3>My Education</h3>
+
+            <p class="highlight-text">Information Science</p>
+
+            <p>Jimma University</p>
+
+            <p>Jimma Institute of Technology</p>
+
+            <p>Third-year undergraduate student</p>
+
+            <p class="muted">Jimma, Ethiopia</p>
+
+          </article>
+
+          <!-- Work Experience -->
+          <article class="about-card" id="work">
+
+            <div class="section-icon">03</div>
+
+            <h3>My Work</h3>
+
+            <p class="highlight-text">Network Marketer</p>
+
+            <p>
+              I am involved in network marketing, where I focus
+              on building relationships, connecting with people,
+              and learning about business development and personal growth.
+            </p>
+
+            <p>
+              This experience encourages me to improve my
+              communication, teamwork, and interpersonal skills.
+              I am interested in helping people discover opportunities,
+              develop themselves, and work toward their goals.
+            </p>
+
+          </article>
+
+          <!-- Interests -->
+          <article class="about-card">
+
+            <div class="section-icon">04</div>
+
+            <h3>My Interests</h3>
+
+            <div class="tag-list">
+              <span>Web Development</span>
+              <span>Information Management</span>
+              <span>Network Marketing</span>
+              <span>Digital Business</span>
+              <span>Graphic Design</span>
+              <span>Communication</span>
+              <span>Entrepreneurship</span>
+              <span>Personal Development</span>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">MY CURRENT ABILITIES</p>
+          <h2>My skills &amp; <span>toolkit.</span></h2>
+          <p>
+            These are the skills I am currently developing
+            and using in my learning journey.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- HTML -->
+          <article class="skill-card">
+            <div class="skill-symbol">&lt;/&gt;</div>
+            <h3>HTML</h3>
+            <p>
+              Structuring website content and organizing
+              the elements of web pages.
+            </p>
+          </article>
+
+          <!-- CSS -->
+          <article class="skill-card">
+            <div class="skill-symbol">#</div>
+            <h3>CSS</h3>
+            <p>
+              Styling web pages and creating clean,
+              attractive website layouts.
+            </p>
+          </article>
+
+          <!-- GitHub -->
+          <article class="skill-card">
+            <div class="skill-symbol">⌘</div>
+            <h3>GitHub</h3>
+            <p>
+              Learning to store, manage, and share
+              my website projects online.
+            </p>
+          </article>
+
+          <!-- Graphic Design -->
+          <article class="skill-card">
+            <div class="skill-symbol">✧</div>
+            <h3>Graphic Design</h3>
+            <p>
+              Creating visual designs with attention
+              to color, layout, and clear communication.
+            </p>
+          </article>
+
+          <!-- Communication -->
+          <article class="skill-card">
+            <div class="skill-symbol">Aa</div>
+            <h3>Communication</h3>
+            <p>
+              Communicating with people in my mother tongue
+              to share ideas, understand others, and build relationships.
+            </p>
+          </article>
+
+        </div>
+
+        <p class="skills-note">
+          I am continuing to practice and improve these skills as I learn.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">MY WORK &amp; IDEAS</p>
+          <h2>Projects I have built <span>or plan to build.</span></h2>
+          <p>
+            Each project is an opportunity to learn,
+            practice, and create something useful.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Portfolio Project -->
+          <article class="project-card">
+
+            <div class="project-art portfolio-art">
+
+              <span class="art-label">PROJECT 01</span>
+
+              <div class="mock-window">
+
+                <div class="mock-dots">
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+
+                <div class="mock-layout">
+
+                  <div class="mock-sidebar"></div>
+
+                  <div class="mock-content">
+                    <div class="mock-line long"></div>
+                    <div class="mock-line short"></div>
+                    <div class="mock-boxes">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">WEB DEVELOPMENT</p>
+
+              <h3>Personal Portfolio Website</h3>
+
+              <p>
+                A professional online space to introduce myself,
+                share my skills, showcase my projects, and
+                connect with other people.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Hotel Website Project -->
+          <article class="project-card">
+
+            <div class="project-art hotel-art">
+
+              <span class="art-label">PROJECT 02</span>
+
+              <div class="hotel-preview">
+
+                <span class="hotel-mini">STAR HOTEL</span>
+
+                <div class="hotel-stars">✦ ✦ ✦</div>
+
+                <div class="hotel-lines"></div>
+
+                <div class="hotel-button"></div>
+
+              </div>
+
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">BUSINESS WEBSITE</p>
+
+              <h3>Star Hotel Website</h3>
+
+              <p>
+                A hotel website concept designed to present
+                accommodation, introduce services, and help
+                visitors learn about the hotel.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Web Design</span>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Future Agriculture Project -->
+          <article class="project-card">
+
+            <div class="project-art agriculture-art">
+
+              <span class="art-label">PROJECT 03</span>
+
+              <div class="farm-scene">
+                <div class="farm-sun"></div>
+                <div class="farm-hill hill-one"></div>
+                <div class="farm-hill hill-two"></div>
+                <div class="farm-field"></div>
+                <div class="farm-stalk">♧</div>
+              </div>
+
+            </div>
+
+            <div class="project-body">
+
+              <p class="project-type">FUTURE PROJECT IDEA</p>
+
+              <h3>Digital Agriculture Platform</h3>
+
+              <p>
+                An idea for connecting farmers, agricultural
+                producers, and customers to markets for coffee,
+                grains, livestock, and dairy products.
+              </p>
+
+              <div class="project-tags">
+                <span>Agriculture</span>
+                <span>Digital Business</span>
+                <span>Innovation</span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="section vision-section" id="vision">
+      <div class="container vision-grid">
+
+        <div>
+          <p class="eyebrow">LOOKING AHEAD</p>
+
+          <h2>
+            My vision is to turn
+            <span>ideas into impact.</span>
+          </h2>
+        </div>
+
+        <div class="vision-content">
+
+          <h3>My Personal Vision</h3>
+
+          <p>
+            To help people look beyond their current circumstances,
+            confidently pursue the life they desire and their goals,
+            and become a good example to others.
+          </p>
+
+          <h3>Mul'ata Koo</h3>
+
+          <p lang="om">
+            Namoonni haala amma keessa jiran qofa ilaaluu dhiisanii,
+            jireenya hawwan fi kaayyoo isaanii ofitti amanamummaa
+            guutuudhaan akka hordofan, akkasumas namoota biroof
+            fakkeenya gaarii akka ta’an gargaaruu.
+          </p>
+
+          <h3>My Company Vision</h3>
+
+          <p>
+            I aspire to build a company that connects farmers
+            and customers directly through digital platforms
+            and physical business operations, using web development
+            and technology to create opportunities, improve market
+            access, and connect local products with customers
+            in Ethiopia and around the world.
+          </p>
+
+          <p>
+            Through personal development, network marketing,
+            entrepreneurship, and technology, I want to inspire
+            people, create value, and contribute to a better future.
+          </p>
+
+          <div class="vision-motto">
+            Learn. Build. Improve. Repeat.
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+
+        <div class="contact-copy">
+
+          <p class="eyebrow">LET'S CONNECT</p>
+
+          <h2>
+            Have an idea?
+            <span>Let's talk.</span>
+          </h2>
+
+          <p>
+            I welcome opportunities to learn, collaborate,
+            discuss technology, connect with others, and
+            work on meaningful projects or business ideas.
+            Feel free to contact me.
+          </p>
+
+          <a
+            class="btn btn-primary"
+            href="mailto:chalgrima6265@gmail.com"
+          >
+            Send Me an Email ↗
+          </a>
+
+        </div>
+
+        <div class="contact-details">
+
+          <!-- Email -->
+          <a
+            class="contact-item"
+            href="mailto:chalgrima6265@gmail.com"
+          >
+            <span class="contact-icon">✉</span>
+
+            <span>
+              <small>EMAIL ADDRESS</small>
+              <strong>chalgrima6265@gmail.com</strong>
+            </span>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+          <!-- Phone -->
+          <a
+            class="contact-item"
+            href="tel:0927626540"
+          >
+            <span class="contact-icon">☎</span>
+
+            <span>
+              <small>PHONE NUMBER</small>
+              <strong>0927626540</strong>
+            </span>
+
+            <span class="contact-arrow">↗</span>
+          </a>
+
+          <!-- Location -->
+          <div class="contact-item">
+
+            <span class="contact-icon">⌖</span>
+
+            <span>
+              <small>LOCATION</small>
+              <strong>Jimma, Ethiopia</strong>
+            </span>
+
+          </div>
+
+          <!-- Telegram -->
+          <div class="contact-item">
+
+            <span class="contact-icon">➤</span>
+
+            <span>
+              <small>TELEGRAM</small>
+              <strong>To be added</strong>
+            </span>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a class="logo" href="#home">CG<span>.</span></a>
+
+      <p>Learn. Build. Improve. Repeat.</p>
+
+      <p>
+        © <span id="year"></span> Chala Girma. Built with purpose.
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+  >
+    ↑
+  </button>
+
 </body>
 </html>
